@@ -1,11 +1,20 @@
 Everything Journey Together Forever does, page by page. New here? Start with [how it works](Home#how-it-works).
 
-- [Create a fellowship](#create-a-fellowship) · [Shape the journey](#shape-the-journey) · [Where you stand](#where-you-stand)
-- [Chapters and dungeons](#chapters-and-dungeons) · [Nobody left behind](#nobody-left-behind) · [The Adventurers](#the-adventurers)
-- [Quests and attunements](#quests-and-attunements) · [The rulebook and votes](#the-rulebook-and-votes) · [Gatherings](#gatherings)
-- [Chronicle, Moments and History](#chronicle-moments-and-history) · [Group photo](#group-photo)
+- [Create a fellowship](#create-a-fellowship)
+- [Shape the journey](#shape-the-journey)
+- [Where you stand](#where-you-stand)
+- [Chapters and dungeons](#chapters-and-dungeons)
+- [Nobody left behind](#nobody-left-behind)
+- [The Adventurers](#the-adventurers)
+- [Quests and attunements](#quests-and-attunements)
+- [The rulebook and votes](#the-rulebook-and-votes)
+- [Gatherings](#gatherings)
+- [Chronicle, Moments and History](#chronicle-moments-and-history)
+- [Group photo](#group-photo)
 - [Toasts, the tracker and the picture moment](#toasts-the-tracker-and-the-picture-moment)
-- [The Endgame and raids](#the-endgame-and-raids) · [Guild Master tournament](#guild-master-tournament) · [Discord](#discord)
+- [The Endgame and raids](#the-endgame-and-raids)
+- [Guild Master tournament](#guild-master-tournament)
+- [Discord](#discord)
 - [Look and settings](#look-and-settings)
 
 ## Create a fellowship
@@ -191,4 +200,3 @@ log out; the app reads it from your saved data and posts nothing you have not ch
   fellowship, for your rank.
 - Settings for every toast, the tracker's lines, chat messages, the cap warning, sounds, reduced effects and the
   minimap button.
-
