@@ -9,8 +9,20 @@ Built for **WoW Forever**. Until Forever is out, it is developed and tested on t
 
 ![The Overview: where you stand, Play now, where the Adventurers stand and this chapter's dungeons](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/overview.jpg)
 
+**At a glance**
+- **Chapters, not a race**: the road to 60 in chapters, each with a floor, a cap and dungeons you clear together.
+  Nobody runs ahead, and nobody is left behind.
+- **No bookkeeping**: levels, clears from boss kills, quests and attunements are picked up as you play.
+- **Challenge modes**: Hardcore Fellowship, Shared lives, Lord of the Rings, Race to 60 and nine more, chosen when
+  the fellowship is founded.
+- **Your story, kept**: a Chronicle of every run, Firsts as a cabinet of medals, and Moments with who was there.
+- **A group photo**: the whole fellowship in 3D on the whole screen, with poses and backdrops.
+- **Your fellowship, your way**: your own journey, a rulebook anyone can propose changes to, Gatherings, a Guild
+  Master tournament and posts to your Discord.
+
 ## In this wiki
-- **[Features](Features)**: everything the addon does, page by page, with pictures.
+- **[Features](Features)**: everything the addon does, with pictures, on 5 pages:
+  [Play together](Play-together), [Challenge modes](Challenge-modes), [Lead the fellowship](Lead-the-fellowship), [Memories](Memories), [On your screen](On-your-screen).
 - On this page: [how it works](#how-it-works), [commands](#commands),
   [playing at different times](#playing-at-different-times), [status](#status-beta), [install](#install) and
   [license and credits](#license-and-credits).
@@ -29,6 +41,9 @@ Built for **WoW Forever**. Until Forever is out, it is developed and tested on t
   **Optional** (it never holds anyone back).
 - Stay at or below the cap until the chapter is done. The rules say how strict that is, and fellowship runs may take
   you a level further.
+- **Joining**: someone in a fellowship invites you by name, and the invitation shows on the **Join a fellowship** page
+  and in your inbox. Choose your role and **Accept**. **Leaving** is a button on the Adventurers page; when the Leader
+  leaves, the next Adventurer leads and the journey goes on for everyone else.
 
 ## Commands
 - `/jtf`: open or close the book (or click the minimap button)
