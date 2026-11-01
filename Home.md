@@ -34,6 +34,7 @@ Built for **WoW Forever**. Until Forever is out, it is developed and tested on t
 - `/jtf`: open or close the book (or click the minimap button)
 - `/jtf chapter`, `/jtf heroes`, `/jtf quests`: open those pages
 - `/jtf photo`: the group photo
+- `/jtf news`: What's New
 - `/jtf settings`: Settings
 
 ## Playing at different times
