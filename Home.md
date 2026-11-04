@@ -5,7 +5,7 @@ or falling behind. You create a **fellowship**, invite your Adventurers, and wal
 **chapters**. Each chapter has a level floor, a level cap and the dungeons you clear as a group. When the chapter is
 done, the next one opens for everyone.
 
-Built for **WoW Forever**. Until Forever is out, it is developed and tested on the retail client.
+Built for **WoW Forever**.
 
 ![The Overview: where you stand, Play now, where the Adventurers stand and this chapter's dungeons](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/overview.jpg)
 
@@ -24,7 +24,7 @@ Built for **WoW Forever**. Until Forever is out, it is developed and tested on t
 - **[Features](Features)**: everything the addon does, with pictures, on 5 pages:
   [Play together](Play-together), [Challenge modes](Challenge-modes), [Lead the fellowship](Lead-the-fellowship), [Memories](Memories), [On your screen](On-your-screen).
 - On this page: [how it works](#how-it-works), [commands](#commands),
-  [playing at different times](#playing-at-different-times), [status](#status-beta), [install](#install) and
+  [playing at different times](#playing-at-different-times), [status](#status), [install](#install) and
   [license and credits](#license-and-credits).
 
 ## How it works
@@ -58,10 +58,7 @@ keeps its own copy of the fellowship and catches up from the others when you log
 offline arrive once someone who has them is online. In dungeons and during boss fights the game holds addon messages;
 they go out when you leave. Characters you have not played for a while show "as of" when you last did.
 
-## Status: beta
-This is a beta. Version 1.0 comes when WoW Forever launches: the addon will be tested there, and its
-dungeon and raid lists brought in line with Forever's.
-
+## Status
 Everything in [Features](Features) is built and checked with the addon's own self-test and screenshot tour on retail, with one account.
 Tests with two or more real accounts are still to come. Everyone in a fellowship should use the same version.
 Please report problems as [GitHub issues](https://github.com/Vaderstrom/JourneyTogetherForever/issues), with a screenshot and the text of any Lua error (`/console scriptErrors 1`).
@@ -70,7 +67,7 @@ Please report problems as [GitHub issues](https://github.com/Vaderstrom/JourneyT
 ## Install
 Install it with the [CurseForge app](https://www.curseforge.com/wow/addons/journey-together-forever), or download the
 zip from the [latest GitHub release](https://github.com/Vaderstrom/JourneyTogetherForever/releases/latest) and unpack it
-into `World of Warcraft/_retail_/Interface/AddOns/` (the folder must be called `JourneyTogetherForever`). Restart the
+into `World of Warcraft/_forever_/Interface/AddOns/` (the folder must be called `JourneyTogetherForever`). Restart the
 game fully after installing or updating, then type `/jtf`.
 
 ## License and credits
