@@ -31,7 +31,8 @@ The **Overview** answers "what now?" at a glance:
 - A **clears table** (Adventurer by dungeon). The Leader can mark a clear or undo one; undoing a clear an earlier
   chapter needs reopens that chapter, and the question says so first.
 - Shortcuts to other addons when you have them: the **Dungeon Journal** addon (loot, quests, where to pick them up)
-  and **Lore Forever** (the story of the place). Nothing of theirs is copied into this addon.
+  and **Spoken** or **Lore Forever** (the story of the place; Settings says which comes first). Nothing of theirs is
+  copied into this addon.
 
 ![The Chapter page: the stage track, the dungeons and who has cleared what](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/chapter.jpg)
 
@@ -58,7 +59,8 @@ The **Overview** answers "what now?" at a glance:
   class crest and when they were last near you.
 - **Inspect**: their gear around the character in 3D, item level, XP, this chapter's dungeons, roles, Whisper and
   Invite to group.
-- **Invite Adventurers**: everyone can invite; the name box suggests friends, Battle.net friends and guild members.
+- **Invite Adventurers**: everyone can invite; the name box fills in names as you type, like the game's mail: friends,
+  Battle.net friends, guild members, your group and the people you played with lately.
   Someone without the addon? **Share it** gives you the addon's page to whisper them.
 - **Roles** and a secondary role, **I'm away**, and the fellowship's make-up (tanks, healers, damage).
 - **Old addon**: everyone sees who runs an older version, and you get one reminder per session when it is you.
@@ -69,11 +71,11 @@ The **Overview** answers "what now?" at a glance:
 ![The Adventurers page](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/adventurers.jpg)
 
 ## Quests and attunements
-- **Shared quests**: quests you and other Adventurers have (**Together**) and quests they have that you could pick
-  up (**You could join**), with everyone's progress and what you can do: **Ask to group up**, Invite to group, or
+- **Shared quests**: quests you and other Adventurers have (**Together now**) and quests they have that you could
+  pick up (**Pick up and join**), grouped by zone with the zone you are in first, with everyone's progress and what you can do: **Ask to group up**, Invite to group, or
   the game's **Share quest**.
 - **Quest chains** learned as the fellowship plays, or all of them from the start with Questie installed.
-- **Attunements and keys** up to 60 (Molten Core, Onyxia, Blackwing Lair, Upper Blackrock Spire, Scholomance,
+- **Attunements and keys** up to 60 (Onyxia, Upper Blackrock Spire, Scholomance,
   Blackrock Depths, Stratholme, Dire Maul and more): a grid of who has done what, and each one's steps.
 - Dungeon quests: how many of each dungeon's quests every Adventurer has picked up.
 
@@ -87,8 +89,8 @@ tracker show the next one.
 ![Gatherings](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/gatherings.jpg)
 
 ## The Endgame and raids
-When the last chapter is complete, **the Endgame** opens: the classic raids (Zul'Gurub, Onyxia's Lair, Molten Core,
-Blackwing Lair, Ruins and Temple of Ahn'Qiraj, Naxxramas), each with who is attuned, every boss with how many
+When the last chapter is complete, **the Endgame** opens: WoW Forever's raids (Barrow Deeps, Hyjal Summit and
+Onyxia's Lair, from 9 December 2026; more as Blizzard announces them), each with who is attuned, every boss with how many
 Adventurers have killed it, and **Find group** for the raid.
 
 ![The Endgame: raids](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/raids.jpg)

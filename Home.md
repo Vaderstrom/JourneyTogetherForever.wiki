@@ -31,7 +31,8 @@ Built for **WoW Forever**.
 - A **fellowship** is a group of characters of one faction, from any guild or none. It has two ranks: the **Leader**
   and the **Adventurers**. Joining is by invitation only.
 - The **journey** is the road from level 1 to 60: a **Prologue** for levels 1-15, then chapters such as
-  *Heroes Awaken, 15-21* or *The Wailing and the Wolf, 21-25*. The Classic journey has 15 chapters.
+  *Heroes Awaken, 15-21* or *The Wailing and the Wolf, 21-25*. The Forever journey, with every
+  dungeon, has 15 chapters; the Classic journey, only Classic's own dungeons, has 12.
 - Each chapter has a **floor** (the lowest level) and a **cap** (the highest). Its **dungeons open** when every
   Adventurer has reached the floor. The chapter is **complete** when its dungeons are cleared; a chapter without
   dungeons is complete when everyone has reached the cap. Then the next chapter opens for the whole fellowship.
@@ -76,7 +77,7 @@ Vaderstrom.
 
 
 - Dungeon and boss data comes from the game's own data tables, via [wago.tools](https://wago.tools).
-- Questie, Dungeon Journal, Attune and Lore Forever are other people's addons. Journey Together Forever only opens
+- Questie, Dungeon Journal, Attune, Spoken and Lore Forever are other people's addons. Journey Together Forever only opens
   them when you have them installed; none of their data is included.
 
 Journey Together Forever is designed and developed by **Vaderstrom**. Claude, Anthropic's AI assistant, has assisted in

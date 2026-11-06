@@ -27,7 +27,7 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
 - A **setup guide** the first time, and **Show me around**: a two-minute walkthrough of the book on a sample
   fellowship, for your rank.
 - Settings for every toast, the tracker's lines, chat messages, the cap warning, sounds, reduced effects and the
-  minimap button.
+  minimap button. Button collectors can gather the minimap button, and the addon is in the game's addon compartment.
 - **What's New**: once after an update, a page over the book with the update's news. `/jtf news` shows it again.
 
 ![What's New, once after each update](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/whats-new.jpg)

@@ -12,7 +12,7 @@ Five steps, and you can change everything later except the challenges:
    rules that fit) and the banner: a colour and an emblem from picture crests and 16 heraldic emblems.
 2. **Play style**: Relaxed, Together or Strict, each shown as a strip of levels: below the floor, slack, floor to
    cap, fellowship runs only, over the cap. Or fine-tune every rule yourself.
-3. **Journey**: Classic, Short chapters, Long chapters, or **your own journey** (one more step: the journey editor).
+3. **Journey**: Forever, Classic, Short chapters, Long chapters, or **your own journey** (one more step: the journey editor).
 4. **Challenges**: none, or any of [the challenge modes](Challenge-modes), on three banners side by side.
 5. **Review**: everything as rows, each with Change, then Create the fellowship.
 
