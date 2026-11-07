@@ -25,7 +25,7 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
   and frames). Drag the corner to resize it (80% to 120%), or go **full screen**, edge to edge.
 - **Themes**: Journal, Night, and Faction (Alliance blue or Horde red).
 - A **setup guide** the first time, and **Show me around**: a two-minute walkthrough of the book on a sample
-  fellowship, for your rank.
+  fellowship, for your rank. The **?** in the header walks you through the page you are on.
 - Settings for every toast, the tracker's lines, chat messages, the cap warning, sounds, reduced effects and the
   minimap button. Button collectors can gather the minimap button, and the addon is in the game's addon compartment.
 - **What's New**: once after an update, a page over the book with the update's news. `/jtf news` shows it again.
