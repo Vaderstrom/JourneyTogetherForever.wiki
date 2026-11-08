@@ -36,10 +36,12 @@ Five steps, and you can change everything later except the challenges:
 
 ## Manage the fellowship
 The Leader's **Manage** page has three tabs:
-- **Adventurers**: what needs the Leader's attention, then every Adventurer with **Make leader**, **Mark away** and
-  **Remove** (each asks first), and the invite box with the invites still waiting for an answer.
+- **Adventurers**: what needs the Leader's attention (each line with Their card and **Seen**), then every Adventurer
+  with **Make leader**, **Mark away** and **Remove** (each asks first), and the invite box with the invites still
+  waiting for an answer.
 - **The fellowship**: its name and banner, as the Adventurers see it in the book, and leaving.
-- **Rules**: the rules on a draft, then Publish (see [the rulebook](#the-rulebook-and-votes)), and the challenges.
+- **Rules**: the rules on a draft, then Publish in a bar at the foot of the page that never scrolls (see
+  [the rulebook](#the-rulebook-and-votes)), and the challenges.
 
 ## The rulebook and votes
 - The **Rules** page is the fellowship's rulebook: six numbered articles in plain sentences, today's values in colour

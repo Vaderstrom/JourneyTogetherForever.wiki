@@ -13,7 +13,9 @@ Built for **WoW Forever**.
 - **Chapters, not a race**: the road to 60 in chapters, each with a floor, a cap and dungeons you clear together.
   Nobody runs ahead, and nobody is left behind.
 - **No bookkeeping**: levels, clears from boss kills, quests and attunements are picked up as you play.
-- **Challenge modes**: Hardcore Fellowship, Shared lives, Lord of the Rings, Race to 60 and nine more, chosen when
+- **Ready for every dungeon**: each dungeon has a page with its quests in the order you act, the chains to start
+  early, and who in the fellowship is ready.
+- **Challenge modes**: Hardcore Fellowship, Shared lives, Lord of the Rings, Race to 60 and ten more, chosen when
   the fellowship is founded.
 - **Your story, kept**: a Chronicle of every run, Firsts as a cabinet of medals, and Moments with who was there.
 - **A group photo**: the whole fellowship in 3D on the whole screen, with poses and backdrops.
@@ -47,7 +49,7 @@ Built for **WoW Forever**.
   leaves, the next Adventurer leads and the journey goes on for everyone else.
 
 ## Commands
-- `/jtf`: open or close the book (or click the minimap button)
+- `/jtf`: open or close the book (or click the minimap button, or set a key: Options → Keybindings → AddOns)
 - `/jtf chapter`, `/jtf heroes`, `/jtf quests`: open those pages
 - `/jtf photo`: the group photo
 - `/jtf news`: What's New

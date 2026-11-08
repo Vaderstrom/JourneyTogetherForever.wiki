@@ -6,8 +6,9 @@ honest from level 1.
   lives** (the fellowship's lives together, shown as candles).
 - **Story and Travel**: **Lord of the Rings** (the first ring anyone finds is the Ring: carry it to Blackrock Mountain
   and destroy it there), **Walk everywhere**, **Questless** and **Race to 60** (your account keeps the best time).
-- **Gear, Gold & More**: **Fellowship-found**, **White gear only**, **Pauper** (you set the gold), **Ironman
-  Fellowship**, **One class only**, **No healers** and **Dungeons only**.
+- **Gear, Gold & More**: **Fellowship-found**, **Fellowship-crafted** (wear only gear someone in the fellowship
+  made), **White gear only**, **Pauper** (you set the gold), **Ironman Fellowship**, **One class only**, **No healers**
+  and **Dungeons only**.
 
 ![Founding: three banners, every challenge in sight; hover one for its rule](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/challenges.jpg)
 
@@ -19,6 +20,6 @@ honest from level 1.
 ![The rulebook's challenges: who broke what, the Ring-bearer, the race clock, and where the challenges stand](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/challenges-rulebook.jpg)
 
 - **The Fallen**: an Adventurer whose last life is spent stays in the fellowship, honoured with a memorial page, and
-  may bring a new character who starts at level 1.
+  may bring a new character who starts at level 1. Each Adventurer can light a candle on the memorial once.
 
 ![In memory of Brannic: a Fallen Adventurer's page](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/memorial.jpg)
