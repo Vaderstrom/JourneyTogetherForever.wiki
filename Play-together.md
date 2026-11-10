@@ -49,10 +49,8 @@ fellowship).
 - Its picture, a short story, its bosses with how many Adventurers were there and who cleared it.
 - **The room**: where to stop questing so its quests still fit by the cap level, which is left for the dungeons' mobs.
   **Show everyone** gives each Adventurer's line.
-- At the foot: **Find group**, a **Waypoint** to the entrance and shortcuts to other addons when you have them: the
-  **Dungeon Journal** addon (loot, quests) and **Spoken** or **Lore Forever** (more of its story; Settings says which
-  comes first). Nothing of theirs is copied into this addon. The Classic entrances are built in; where an Adventurer
-  walks into a dungeon is learned for the whole fellowship, also for WoW Forever's new dungeons.
+- At the foot: **Find group**. **Read more** under the story opens **Spoken** or **Lore Forever** when you have them
+  (Settings says which comes first). Nothing of theirs is copied into this addon.
 - **Who is ready**: a ring for each Adventurer fills as they pick up the dungeon's quests and turns gold when they are
   ready ("2 of 4 ready"). **Show who** lists them, each saying what is still missing ("Needs 1 prequest, 2 quests to
   pick up"); click someone to see their quests. **Remind** an Adventurer who is
@@ -63,7 +61,7 @@ fellowship).
   Every dungeon's quests, where they start and the chains before them are built in, the same for everyone in the
   fellowship. A toast tells you when a dungeon's
   first quest opens to you. **Pin on map** sets a waypoint to where a quest
-  starts.
+  starts, with Questie too.
 
 ![The Deadmines' page: the story, the bosses, Who is ready, and Destruction in Deadmines' ten prequest steps](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/dungeon-page.jpg)
 

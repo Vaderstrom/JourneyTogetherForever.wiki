@@ -40,7 +40,7 @@ Built for **WoW Forever**.
   dungeons is complete when everyone has reached the cap. Then the next chapter opens for the whole fellowship.
 - A dungeon is **cleared** for you once you were in the group for every boss that counts, in one run or over
   several. A boss kill counts when enough Adventurers of the fellowship are in the group (4 by default).
-- Each dungeon in a chapter is **Mandatory**, a **Bridge** (it belongs to the next chapter but may be run now) or
+- Each dungeon in a chapter is **Mandatory**, **From the next chapter** (it belongs to the next chapter but may be run now) or
   **Optional** (it never holds anyone back).
 - Stay at or below the cap until the chapter is done. The rules say how strict that is, and fellowship runs may take
   you a level further.
@@ -81,7 +81,7 @@ Vaderstrom.
 
 
 - Dungeon and boss data comes from the game's own data tables, via [wago.tools](https://wago.tools).
-- Questie, Dungeon Journal, Attune, Spoken and Lore Forever are other people's addons. Journey Together Forever opens
+- Questie, Attune, Spoken and Lore Forever are other people's addons. Journey Together Forever opens
   them when you have them installed.
 
 Journey Together Forever is designed and developed by **Vaderstrom**. Claude, Anthropic's AI assistant, has assisted in
