@@ -1,6 +1,6 @@
 Part of [Features](Features). New here? Start with [how it works](Home#how-it-works).
 
-- [Where you stand](#where-you-stand)
+- [Where we stand](#where-we-stand)
 - [Chapters and dungeons](#chapters-and-dungeons)
 - [The dungeon pages](#the-dungeon-pages)
 - [Nobody left behind](#nobody-left-behind)
@@ -9,31 +9,29 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
 - [Gatherings](#gatherings)
 - [The Endgame and raids](#the-endgame-and-raids)
 
-## Where you stand
-The **Overview** answers "what now?" at a glance:
-- **Where you stand**: one headline for the chapter ("Dungeons are open"), its three steps, your level on a line from
-  the floor to the cap ("Ready, 3 levels to the cap") and one main button.
-- **Play now**: the one best thing to do with whoever is online, with one button (Find group or Invite to group).
-- **Where the Adventurers stand**: below the floor, ready, at the cap, over the cap, away; and the chapter's dungeons.
-- **Room for the dungeon quests**: how far the chapter's dungeon quests (and the dungeons' mobs, once your fellowship
-  has run them) will take you, and where to stop questing so they still fit under the cap: a red pin on your level
-  bar, read like the game's XP bar ("level 26, 60% into it"). A quest's XP comes from the game itself. Two toasts warn
-  you half a level before that point and at it.
-- The **contents** of the whole journey (later chapters can stay hidden until reached), the next Gathering and the
-  recent history.
-- **Since you were last here**: what changed while you were away, who levelled, and where the fellowship stands now.
+## Where we stand
+The **Overview** answers "what now?" at a glance, all of it in view without scrolling:
+- The chapter's picture and **Where we stand**: the level track with every Adventurer from the floor to the cap, one
+  line on where the fellowship is, and where to stop questing so the dungeon quests still fit under the cap (a red
+  tick on the track; the figures on hover). A quest's XP comes from the game itself. Two toasts warn you half a
+  level before that point and at it.
+- **Focus now**: the one thing to do next, why, and one button (Find group, Invite to group, Get ready).
+- **Since last time**: who levelled and the Chronicle's newest lines since you last looked.
+- **Coming up**: the next dungeon to get ready for, the next two Gatherings and the next chapter.
 
 ## Chapters and dungeons
 - A **stage track** for the chapter: Everyone at the floor, Run the dungeons, Milestones, Complete. While someone is
   below the floor, a waiting box says who, how far, and about how long at their pace.
-- The **level track**: the chapter's floor and cap with every Adventurer on one line, also on the Adventurers page.
-- Every dungeon as a row with its picture, role, levels and state ("4 of 7 bosses", "2 still need it"), with
-  **Find group**, which invites the Adventurers online who still need it (a tank and a healer first). Point at a
-  picture to see it large.
-- The dungeons in a **suggested order**: the mandatory ones first, lowest levels first, then the bridges and optional
-  ones. With several mandatory dungeons, the first one not cleared says **Recommended next**.
-- A **scroll** on each row with the number of quests to pick up before you go. A click on the row opens
-  [the dungeon's page](#the-dungeon-pages).
+- **Your To do**, in the order you act: reach the floor, then every dungeon as a row with its picture, role, levels
+  and what you need for it ("2 quests to pick up", "Ready: your quests are in your log"), with **Find group** (it
+  invites the Adventurers online who still need it, a tank and a healer first) or **Get ready**. The mandatory ones
+  come first, lowest levels first; the first one not cleared says **Recommended next**. Then the chapter's Required
+  **milestones**, with **Tick off** for the Leader. Then **For later dungeons**: a quest or a chain to start now for a
+  dungeon of a later chapter. Then **If you like**: the next chapter's dungeons that may be run now (From the next
+  chapter) and the Optional milestones. A click on a row opens [the dungeon's page](#the-dungeon-pages).
+- **All chapters**: the whole journey (later chapters can stay hidden until reached).
+- The **level track**, where the Adventurers stand (below the floor, ready, at the cap, over the cap, away) and the room
+  for the dungeon quests.
 - **Clears are picked up from boss kills** (no clicking needed). A message with the dungeon's picture and who was in
   the group tells everyone the moment the last needed boss dies; Adventurers outside the group hear it when the group
   leaves the instance.
@@ -43,21 +41,31 @@ The **Overview** answers "what now?" at a glance:
 ![The Chapter page: the stage track, the dungeons and who has cleared what](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/chapter.jpg)
 
 ## The dungeon pages
-Every dungeon and raid has a page of its own. Open it from a dungeon row on the Chapter page, the Overview, Journey
-Admin, the Dungeon quests list or a raid card; **‹ Back** returns to where you were.
-- Its picture, a short story, its bosses with how many Adventurers were there, who cleared it, and how much room its
-  quests and mobs give you.
+Every dungeon and raid has a page of its own, and it is the one place for getting ready. Open it from a dungeon row
+on the Chapter page, the Overview, the **Dungeons** page, Journey Admin or a raid card; **‹ Back** returns to where
+you were. The **Dungeons** page in the sidebar shows every dungeon of the journey chapter by chapter, later chapters
+too, with a gold check on the ones your fellowship has cleared (Settings can show only the ones open to the
+fellowship).
+- Its picture, a short story, its bosses with how many Adventurers were there and who cleared it.
+- **The room**: where to stop questing so its quests still fit by the cap level, which is left for the dungeons' mobs.
+  **Show everyone** gives each Adventurer's line.
 - At the foot: **Find group**, a **Waypoint** to the entrance and shortcuts to other addons when you have them: the
   **Dungeon Journal** addon (loot, quests) and **Spoken** or **Lore Forever** (more of its story; Settings says which
   comes first). Nothing of theirs is copied into this addon. The Classic entrances are built in; where an Adventurer
   walks into a dungeon is learned for the whole fellowship, also for WoW Forever's new dungeons.
 - **Who is ready**: a ring for each Adventurer fills as they pick up the dungeon's quests and turns gold when they are
-  ready. Click someone to see their quests. **Remind** an Adventurer who is online and not ready, once a day.
-- Its quests for your side, in the order you act: **1. Start early** (each step of the chain before a dungeon quest,
-  with its level and where it starts), **2. Pick up before you go** and **3. Starts inside**. **Pin on map** sets a
-  waypoint to where a quest starts.
+  ready ("2 of 4 ready"). **Show who** lists them, each saying what is still missing ("Needs 1 prequest, 2 quests to
+  pick up"); click someone to see their quests. **Remind** an Adventurer who is
+  online and not ready, once a day.
+- Its quests for your side, in the order you act: **1. Prequest chains** (the chain before a dungeon quest, folded to the
+  step you are on), **2. Pick up before you go** and **3. Starts inside**, each with where it starts, its level and
+  where you stand.
+  Every dungeon's quests, where they start and the chains before them are built in, the same for everyone in the
+  fellowship. A toast tells you when a dungeon's
+  first quest opens to you. **Pin on map** sets a waypoint to where a quest
+  starts.
 
-![The Deadmines' page: the story, the bosses, Who is ready, and Destruction in Deadmines' seven steps to start early](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/dungeon-page.jpg)
+![The Deadmines' page: the story, the bosses, Who is ready, and Destruction in Deadmines' ten prequest steps](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/dungeon-page.jpg)
 
 ## Nobody left behind
 - **Help runs**: a group with someone below the floor counts as a fellowship run.
@@ -96,14 +104,7 @@ Admin, the Dungeon quests list or a raid card; **‹ Back** returns to where you
 ![The Adventurers page](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/adventurers.jpg)
 
 ## Quests and attunements
-The **Quests** page has four tabs:
-- **Dungeon quests**: the dungeons that open at your chapter, each with your ring, a scroll with the quests still to
-  pick up or start, and a door where every quest starts inside. Every dungeon has its quest list, with each quest's
-  level and where it starts (the quest giver and zone, an item, or inside). With Questie running, a quest whose start
-  the addon does not know yet shows Questie's quest giver and place; nothing of Questie's is kept or sent. Where a
-  quest starts is also learned when anyone in the fellowship picks it up, and a toast tells you when a dungeon's first
-  quest opens to you. The right page lists your chapter's dungeons with how many Adventurers are ready ("2 of 4
-  ready").
+The **Quests** page has three tabs:
 - **Shared quests**: quests you and other Adventurers have (**Together now**) and quests they have that you could
   pick up (**Pick up and join**), grouped by zone with the zone you are in first, with everyone's progress and what you can do: **Ask to group up**, Invite to group, or
   the game's **Share quest**.
@@ -111,7 +112,7 @@ The **Quests** page has four tabs:
 - **Attunements and keys** up to 60 (Onyxia, Upper Blackrock Spire, Scholomance,
   Blackrock Depths, Stratholme, Dire Maul and more): a grid of who has done what, and each one's steps.
 
-![Quests: the Dungeon quests list, with your ring and the quests still to pick up for each dungeon](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/quests.jpg)
+![Quests: the quests you share, by zone, with everyone's progress](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/quests.jpg)
 
 ![Attunements: who has done which steps](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/attunements.jpg)
 
@@ -126,6 +127,7 @@ tracker show the next one.
 When the last chapter is complete, **the Endgame** opens: WoW Forever's raids (Barrow Deeps, Hyjal Summit and
 Onyxia's Lair, from 9 December 2026; more as Blizzard announces them), each with who is attuned, every boss with how many
 Adventurers have killed it, and **Find group** for the raid. A raid not open yet shows its picture and a countdown
-("Opens in 33 days").
+("Opens in 33 days"). To look through the raids before then, Settings → Dungeons and raids → Raids page: Show all puts
+**Raids** in the sidebar from the start.
 
 ![The Endgame: raids](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/raids.jpg)

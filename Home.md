@@ -7,7 +7,7 @@ done, the next one opens for everyone.
 
 Built for **WoW Forever**.
 
-![The Overview: where you stand, Play now, where the Adventurers stand and this chapter's dungeons](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/overview.jpg)
+![The Overview: where we stand, Focus now, Since last time and Coming up](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/overview.jpg)
 
 **At a glance**
 - **Chapters, not a race**: the road to 60 in chapters, each with a floor, a cap and dungeons you clear together.
@@ -66,6 +66,7 @@ Journey Together Forever is released for WoW Forever. Every version is checked i
 self-test and screenshot tour. Everyone in a fellowship should use the same version: the addon tells you when a newer one
 is out.
 Please report problems as [GitHub issues](https://github.com/Vaderstrom/JourneyTogetherForever/issues), with a screenshot and the text of any Lua error (`/console scriptErrors 1`).
+The bug button in the book's header has the addresses to copy and your version.
 [CHANGELOG.md](https://github.com/Vaderstrom/JourneyTogetherForever/blob/main/CHANGELOG.md) lists what changed.
 
 ## Install
@@ -80,8 +81,8 @@ Vaderstrom.
 
 
 - Dungeon and boss data comes from the game's own data tables, via [wago.tools](https://wago.tools).
-- Questie, Dungeon Journal, Attune, Spoken and Lore Forever are other people's addons. Journey Together Forever only opens
-  them when you have them installed; none of their data is included.
+- Questie, Dungeon Journal, Attune, Spoken and Lore Forever are other people's addons. Journey Together Forever opens
+  them when you have them installed.
 
 Journey Together Forever is designed and developed by **Vaderstrom**. Claude, Anthropic's AI assistant, has assisted in
 its development.

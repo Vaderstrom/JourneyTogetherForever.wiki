@@ -15,7 +15,7 @@ honest from level 1.
 - The addon can't stop anyone, but it notices: a broken rule is written in the Chronicle and shown on that
   Adventurer's card, and they play on. One class only and No healers are held at the door.
 - The rulebook has an article for the challenges: each with its rule, who broke it, the lives left, the Ring and the
-  race clock, and tiles for where the challenges stand. The Leader can turn one off in Manage, for good.
+  race clock, and tiles for where the challenges stand. The Leader can turn one off when editing the rules, for good.
 
 ![The rulebook's challenges: who broke what, the Ring-bearer, the race clock, and where the challenges stand](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/challenges-rulebook.jpg)
 

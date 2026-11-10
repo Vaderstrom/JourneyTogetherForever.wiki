@@ -5,7 +5,8 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
 - [Discord](#discord)
 
 ## Chronicle, Moments and History
-- **Chronicle**: the journey's story. Every run, whether it counted and why not ("3 Adventurers, 4 needed"), leader
+The **Chronicle** has three tabs:
+- **The journey**: its story. Every run, whether it counted and why not ("3 Adventurers, 4 needed"), leader
   changes, going over the cap, and **session recaps**: after playing together, how long, with whom, the levels, the
   dungeons, the bosses and the quests.
 - **Firsts**: the first Adventurer to reach level 10, 20 ... 60, to fall, to wear a rare or an epic item, to ride a
@@ -14,8 +15,8 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
 - **Moments**: the big moments, kept as they happened: a chapter begins, a dungeon is cleared for the first time, a
   milestone, a first, someone reaches 60, a champion is crowned. Each with its picture, **who was there** with their levels
   then, and how many screenshots you took.
-- **History**: the fellowship's own story: founded, who joined and left, Leaders, rules and votes, Gatherings and the
-  tournament.
+- **The fellowship**: its own story: founded, who joined and left, Leaders, rules and votes, Gatherings and the
+  tournament, each under its day.
 
 ![Firsts: a cabinet of medals, and the tallies](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/firsts.jpg)
 

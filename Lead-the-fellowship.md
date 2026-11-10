@@ -26,7 +26,7 @@ Five steps, and you can change everything later except the challenges:
   **Whole journey** (start over, Import, Export).
 - Drag dungeons from **Every dungeon** (all of them by level, gold where it fits) onto a chapter. A dungeon can sit in
   more than one chapter (Blackrock Depths in three, for its parts).
-- Each dungeon is Mandatory, Bridge or Optional, and you can choose **which bosses** a clear needs.
+- Each dungeon is Mandatory, From the next chapter or Optional, and you can choose **which bosses** a clear needs.
 - **Milestones**, up to ten per chapter, Required or Optional: a quest everyone has handed in, a level everyone
   reaches, an attunement or key, or one the Leader ticks off by hand.
 - **Export** the journey as a string to share with another fellowship, or **Import** one. Changes are a draft until
@@ -35,21 +35,20 @@ Five steps, and you can change everything later except the challenges:
 ![Journey Admin: the ruler, the chapters with their dungeons, and the chosen chapter](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/journey-editor.jpg)
 
 ## Manage the fellowship
-The Leader's **Manage** page has three tabs:
-- **Adventurers**: what needs the Leader's attention (each line with Their card and **Seen**), then every Adventurer
-  with **Make leader**, **Mark away** and **Remove** (each asks first), and the invite box with the invites still
-  waiting for an answer.
+The Leader's **Manage** page has two tabs:
+- **Adventurers**: every Adventurer with **Make leader**, **Mark away** and **Remove** (each asks first), and the
+  invite box with the invites still waiting for an answer.
 - **The fellowship**: its name and banner, as the Adventurers see it in the book, and leaving.
-- **Rules**: the rules on a draft, then Publish in a bar at the foot of the page that never scrolls (see
-  [the rulebook](#the-rulebook-and-votes)), and the challenges.
+
+What needs the Leader's attention is in the inbox; the rules are edited on [the Rules page](#the-rulebook-and-votes).
 
 ## The rulebook and votes
 - The **Rules** page is the fellowship's rulebook: six numbered articles in plain sentences, today's values in colour
   (Leveling together, Dungeon runs, Away, If the Leader is away, The book, Guild Master tournament).
 - **Any Adventurer can propose a change**, and everyone votes Yes or No. It passes when more than half say Yes (away
   Adventurers are not counted), or ends after 3 days.
-- The Leader sets the rules on a draft in **Manage** and publishes them; everyone gets a toast and a line in the
-  History.
+- The Leader presses **Edit the rules** on the Rules page, changes them on a draft and presses **Publish**, in a bar
+  at the foot of the page that never scrolls; everyone gets a toast and a line in the Chronicle.
 - The rules: floor and cap allowance, XP from fellowship runs past the cap, Adventurers needed for a run, how many
   must clear each dungeon, away after N days, takeover after N days, which chapters Adventurers can see, and the
   tournament.
