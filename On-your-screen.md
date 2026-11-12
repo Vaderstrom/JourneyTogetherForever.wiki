@@ -32,8 +32,8 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
   of the Overview, the sidebar, the buttons at the top and the tracker. The whole tour is in Settings, and the **?** in
   the header walks you through the page you are on.
 - Settings for every toast (under three headings, each with a tick for its whole group), the tracker's lines, chat
-  messages, the cap warning, sounds, reduced effects and the minimap button. A **key** opens the book (Options →
-  Keybindings → AddOns), at the page you choose. Button collectors can gather the minimap button, and the addon is in the game's addon compartment.
+  messages, the cap warning, sounds, reduced effects and the minimap button. A **key**, Shift+J unless the game uses it already, opens the book at the page you
+  choose (Options → Keybindings → Journey Together Forever). Button collectors can gather the minimap button, and the addon is in the game's addon compartment.
 - **What's New**: once after an update, a page over the book with the update's news. `/jtf news` shows it again.
 
 ![What's New, once after each update](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/whats-new.jpg)

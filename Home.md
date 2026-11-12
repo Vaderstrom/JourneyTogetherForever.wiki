@@ -49,7 +49,7 @@ Built for **WoW Forever**.
   leaves, the next Adventurer leads and the journey goes on for everyone else.
 
 ## Commands
-- `/jtf`: open or close the book (or click the minimap button, or set a key: Options → Keybindings → AddOns)
+- `/jtf`: open or close the book (or click the minimap button, or press Shift+J; change the key in Options → Keybindings → Journey Together Forever)
 - `/jtf chapter`, `/jtf heroes`, `/jtf quests`: open those pages
 - `/jtf photo`: the group photo
 - `/jtf news`: What's New
