@@ -35,10 +35,8 @@ Five steps, and you can change everything later except the challenges:
 ![Journey Admin: the ruler, the chapters with their dungeons, and the chosen chapter](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/journey-editor.jpg)
 
 ## Manage the fellowship
-The Leader's **Manage** page has two tabs:
-- **Adventurers**: every Adventurer with **Make leader**, **Mark away** and **Remove** (each asks first), and the
-  invite box with the invites still waiting for an answer.
-- **The fellowship**: its name and banner, as the Adventurers see it in the book, and leaving.
+The Leader's **Manage** page: every Adventurer with **Make leader**, **Mark away** and **Remove** (each asks first),
+and the fellowship's name, banner colour and emblem. Invites are on the Adventurers page.
 
 What needs the Leader's attention is in the inbox; the rules are edited on [the Rules page](#the-rulebook-and-votes).
 

@@ -29,7 +29,7 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
   and frames). Drag the corner to resize it (80% to 120%), or go **full screen**, edge to edge.
 - **Themes**: Journal, Night, and Faction (Alliance blue or Horde red).
 - A **setup guide** the first time (it asks where you want the tracker), then **Show me around**: a short first tour
-  of the Overview, the sidebar, the buttons at the top and the tracker. The whole tour is in Settings, and the **?** in
+  of the Overview, the sidebar, the buttons at the top and the tracker. Settings starts it again, and the **?** in
   the header walks you through the page you are on.
 - Settings for every toast (under three headings, each with a tick for its whole group), the tracker's lines, chat
   messages, the cap warning, sounds, reduced effects and the minimap button. A **key**, Shift+J unless the game uses it already, opens the book at the page you

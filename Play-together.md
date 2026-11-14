@@ -93,7 +93,7 @@ fellowship).
 - **Inspect**: their gear around the character in 3D, item level, XP, this chapter's dungeons, roles, Whisper and
   Invite to group. Someone who is not near you shows a card with their class, role, item level and their gear as a
   list in its quality colours.
-- **Invite Adventurers**: everyone can invite; the name box fills in names as you type, like the game's mail: friends,
+- **Invite Adventurers**: everyone can invite, here on the Adventurers page; the name box fills in names as you type, like the game's mail: friends,
   Battle.net friends, guild members, your group and the people you played with lately.
   Someone without the addon? **Share it** gives you the addon's page to whisper them. The invitation reaches them
   as a toast with **Accept** and **Decline**.
