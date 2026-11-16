@@ -14,18 +14,19 @@ The **Overview** answers "what now?" at a glance, all of it in view without scro
 - The chapter's picture and **Where we stand**: the level track with every Adventurer from the floor to the cap, one
   line on where the fellowship is, and where to stop questing so the dungeon quests still fit under the cap (a red
   tick on the track; the figures on hover). A quest's XP comes from the game itself. Two toasts warn you half a
-  level before that point and at it.
+  level before that point and at it. **Your dungeon quests** opens your dungeon quest log at the book's side.
 - **Focus now**: the one thing to do next, why, and one button (Find group, Invite to group, Get ready).
 - **Since last time**: who levelled and the Chronicle's newest lines since you last looked.
 - **Coming up**: the next dungeon to get ready for, the next two Gatherings and the next chapter.
 
 ## Chapters and dungeons
-- A **stage track** for the chapter: Everyone at the floor, Run the dungeons, Milestones, Complete. While someone is
-  below the floor, a waiting box says who, how far, and about how long at their pace.
-- **Your To do**, in the order you act: reach the floor, then every dungeon as a row with its picture, role, levels
+- A **stage track** for the chapter: Everyone at the floor, Run the dungeons, Milestones, Complete. The right page's
+  **Below the floor** says who is below it and how far.
+- **Your To do**, in the order you act: reach the floor ("about 10 hours at your pace"), then every dungeon as a row with its picture, role, levels
   and what you need for it ("2 quests to pick up", "Ready: your quests are in your log"), with **Find group** (it
   invites the Adventurers online who still need it, a tank and a healer first) or **Get ready**. The mandatory ones
-  come first, lowest levels first; the first one not cleared says **Recommended next**. Then the chapter's Required
+  come first, lowest levels first; the first one not cleared says **Recommended next**, and once they are all cleared
+  they fold into one ticked line. Then the chapter's Required
   **milestones**, with **Tick off** for the Leader. Then **For later dungeons**: a prequest chain to start now for a
   dungeon of a later chapter, once you reach its first step's level (a chain you have started comes first, with its step). Then **If you like**: the next chapter's dungeons that may be run now (From the next
   chapter) and the Optional milestones. A click on a row opens [the dungeon's page](#the-dungeon-pages).
@@ -64,8 +65,8 @@ fellowship).
   chain share one row.
   Every dungeon's quests, where they start and the chains before them are built in, the same for everyone in the
   fellowship. A toast tells you when a dungeon's
-  first quest opens to you. **Pin on map** sets a waypoint to where a quest
-  starts, with Questie too.
+  first quest opens to you. **Show on map** opens the world map with a gold ring where a quest starts, and a numbered
+  ring for each step of its chain (the next one glows). Click a ring to set a waypoint and follow it.
 
 ![The Deadmines' page: the story, the bosses, Who is ready, and Destruction in Deadmines' nine prequest steps](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/dungeon-page.jpg)
 
@@ -106,13 +107,18 @@ fellowship).
 ![The Adventurers page](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/adventurers.jpg)
 
 ## Quests and attunements
-The **Quests** page has three tabs:
+The **Quests** page has four tabs:
 - **Shared quests**: quests you and other Adventurers have (**Together now**) and quests they have that you could
   pick up (**Pick up and join**), grouped by zone with the zone you are in first, with everyone's progress and what you can do: **Ask to group up**, Invite to group, or
   the game's **Share quest**.
 - **Quest chains** learned as the fellowship plays, or all of them from the start with Questie installed.
+- **Dungeon quests**: your dungeon quest log. **Under way** lists the chains and quests you have started, **Open now**
+  the ones you can start at your level, in the order of the journey, each with your next step and where it starts.
 - **Attunements and keys** up to 60 (Onyxia, Upper Blackrock Spire, Scholomance,
   Blackrock Depths, Stratholme, Dire Maul and more): a grid of who has done what, and each one's steps.
+
+The game's quest log marks each quest that matters to the journey (a dungeon quest, a step of its chain or a goal),
+and its tooltip names the dungeon and chapter, or the goal.
 
 ![Quests: the quests you share, by zone, with everyone's progress](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/quests.jpg)
 

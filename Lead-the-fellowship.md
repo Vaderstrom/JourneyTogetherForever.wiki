@@ -28,7 +28,10 @@ Five steps, and you can change everything later except the challenges:
   more than one chapter (Blackrock Depths in three, for its parts).
 - Each dungeon is Mandatory, From the next chapter or Optional, and you can choose **which bosses** a clear needs.
 - **Milestones**, up to ten per chapter, Required or Optional: a quest everyone has handed in, a level everyone
-  reaches, an attunement or key, or one the Leader ticks off by hand.
+  reaches, an attunement or key, or one the Leader ticks off by hand. A new journey comes with WoW Forever's own goals
+  as Optional milestones: Cozy Sleeping Bag, Night Watchman's Torch and Friend of the Library.
+- **Back to this chapter** takes the fellowship back to an earlier chapter. It asks first; clears and the Chronicle
+  stay, and everyone gets a message.
 - **Export** the journey as a string to share with another fellowship, or **Import** one. Changes are a draft until
   you press **Publish**, in a bar at the bottom that never scrolls; everyone gets a toast.
 
@@ -47,7 +50,8 @@ What needs the Leader's attention is in the inbox; the rules are edited on [the 
   Adventurers are not counted), or ends after 3 days.
 - The Leader presses **Edit the rules** on the Rules page, changes them on a draft and presses **Publish**, in a bar
   at the foot of the page that never scrolls; everyone gets a toast and a line in the Chronicle.
-- The rules: floor and cap allowance, XP from fellowship runs past the cap, Adventurers needed for a run, how many
+- The rules: floor and cap allowance, **Everyone to the cap first** (the next chapter opens only once the dungeons
+  are cleared and every Adventurer has reached the cap), XP from fellowship runs past the cap, Adventurers needed for a run, how many
   must clear each dungeon, away after N days, takeover after N days, which chapters Adventurers can see, and the
   tournament.
 

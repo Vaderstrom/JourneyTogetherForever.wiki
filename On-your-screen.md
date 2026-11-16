@@ -10,15 +10,15 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
   banner. Each can be turned off, and you can drag them where you like, or hold Ctrl and drag one while it shows.
   Click one to open the page it is about.
 - **The tracker**: the chapter, where you stand (with a little bar to the floor or the cap and where to stop
-  questing), Focus now, a prequest to pick up, dungeons cleared, who is online, the next Gathering, shared quests, your next duel and
+  questing), Focus now, **For the journey** (up to three next steps for your dungeon quests and the chapter's goals), dungeons cleared, who is online, the next Gathering, shared quests, your next duel and
   your inbox, each line with its icon. It starts as a panel you drag anywhere, which can hide until you point at it;
   or put it under the game's quest tracker, as one more section in the game's own look that moves and folds with the
   game's list. Hold Ctrl to drag it by any line, or out from under the game's list.
 - **Picture after a final boss**: Take a picture (with or without the interface) or open the group photo, right
   there in the dungeon.
 - The **inbox** in the header: invitations, votes, Gatherings, asks to group up, the tournament, and for the Leader
-  what needs their attention. A notice that asks no answer has a button to where it is handled, and **Seen** takes it
-  off the count.
+  what needs their attention. Its count is only what waits for your answer; a notice that asks none is listed after
+  them, dimmed, with a button to where it is handled.
 
 ![A big banner: Chapter IV unlocked](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/chapter-unlocked.jpg)
 
