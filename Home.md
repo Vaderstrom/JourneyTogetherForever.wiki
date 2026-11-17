@@ -21,6 +21,7 @@ Built for **WoW Forever**.
 - **A group photo**: the whole fellowship in 3D on the whole screen, with poses and backdrops.
 - **Your fellowship, your way**: your own journey, a rulebook anyone can propose changes to, Gatherings, a Guild
   Master tournament and posts to your Discord.
+- **Or on your own**: follow the journey alone, chapter by your level, until you find a fellowship.
 
 ## In this wiki
 - **[Features](Features)**: everything the addon does, with pictures, on 5 pages:
@@ -47,6 +48,9 @@ Built for **WoW Forever**.
 - **Joining**: someone in a fellowship invites you by name, and the invitation shows on the **Join a fellowship** page
   and in your inbox. Choose your role and **Accept**. **Leaving** is a button on the Adventurers page; when the Leader
   leaves, the next Adventurer leads and the journey goes on for everyone else.
+- **On your own**, the third way in on the Welcome page: follow the WoW Forever journey alone on this character. The
+  chapter follows your level, with no floor or cap, and each dungeon, once open at your level, has its quests to pick
+  up and its run. Nothing is sent to anyone; founding or joining a fellowship replaces it.
 
 ## Commands
 - `/jtf`: open or close the book (or click the minimap button, or press Shift+J; change the key in Options → Keybindings → Journey Together Forever)

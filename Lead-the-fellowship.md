@@ -29,7 +29,8 @@ Five steps, and you can change everything later except the challenges:
 - Each dungeon is Mandatory, From the next chapter or Optional, and you can choose **which bosses** a clear needs.
 - **Milestones**, up to ten per chapter, Required or Optional: a quest everyone has handed in, a level everyone
   reaches, an attunement or key, or one the Leader ticks off by hand. A new journey comes with WoW Forever's own goals
-  as Optional milestones: Cozy Sleeping Bag, Night Watchman's Torch and Friend of the Library.
+  as Optional milestones: Cozy Sleeping Bag, Night Watchman's Torch and Friend of the Library. **Add WoW Forever's
+  goals** puts them into a journey made before them.
 - **Back to this chapter** takes the fellowship back to an earlier chapter. It asks first; clears and the Chronicle
   stay, and everyone gets a message.
 - **Export** the journey as a string to share with another fellowship, or **Import** one. Changes are a draft until

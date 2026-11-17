@@ -8,12 +8,14 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
   reaches the floor or the cap or goes over it, new rules, a Gathering soon, an attunement opens, and more. Big
   moments (a chapter unlocked, the journey complete) show first in the middle of the screen, like the game's Level Up
   banner. Each can be turned off, and you can drag them where you like, or hold Ctrl and drag one while it shows.
-  Click one to open the page it is about.
+  Click one to open the page it is about. A toast that names quests to pick up has **Show on map**: a numbered mark
+  on the world map where each one starts.
 - **The tracker**: the chapter, where you stand (with a little bar to the floor or the cap and where to stop
   questing), Focus now, **For the journey** (up to three next steps for your dungeon quests and the chapter's goals), dungeons cleared, who is online, the next Gathering, shared quests, your next duel and
   your inbox, each line with its icon. It starts as a panel you drag anywhere, which can hide until you point at it;
   or put it under the game's quest tracker, as one more section in the game's own look that moves and folds with the
-  game's list. Hold Ctrl to drag it by any line, or out from under the game's list.
+  game's list. Hold Ctrl to drag it by any line, or out from under the game's list. With ForeverCore it is one
+  section of ForeverCore's quest column, under the quests.
 - **Picture after a final boss**: Take a picture (with or without the interface) or open the group photo, right
   there in the dungeon.
 - The **inbox** in the header: invitations, votes, Gatherings, asks to group up, the tournament, and for the Leader
@@ -31,8 +33,9 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
 - A **setup guide** the first time (it asks where you want the tracker), then **Show me around**: a short first tour
   of the Overview, the sidebar, the buttons at the top and the tracker. Settings starts it again, and the **?** in
   the header walks you through the page you are on.
-- Settings for every toast (under three headings, each with a tick for its whole group), the tracker's lines, chat
-  messages, the cap warning, sounds, reduced effects and the minimap button. A **key**, Shift+J unless the game uses it already, opens the book at the page you
+- Settings for every toast (under three headings, each with a tick for its whole group; point at one to see it), the
+  tracker's lines, chat messages, the cap warning, sounds, reduced effects and the minimap button, whose tooltip shows
+  your chapter, your level against the floor and the cap, the Inbox and the next Gathering. A **key**, Shift+J unless the game uses it already, opens the book at the page you
   choose (Options → Keybindings → Journey Together Forever). Button collectors can gather the minimap button, and the addon is in the game's addon compartment.
 - **What's New**: once after an update, a page over the book with the update's news. `/jtf news` shows it again.
 

@@ -25,14 +25,15 @@ The **Overview** answers "what now?" at a glance, all of it in view without scro
 - **Your To do**, in the order you act: reach the floor ("about 10 hours at your pace"), then every dungeon as a row with its picture, role, levels
   and what you need for it ("2 quests to pick up", "Ready: your quests are in your log"), with **Find group** (it
   invites the Adventurers online who still need it, a tank and a healer first) or **Get ready**. The mandatory ones
-  come first, lowest levels first; the first one not cleared says **Recommended next**, and once they are all cleared
-  they fold into one ticked line. Then the chapter's Required
-  **milestones**, with **Tick off** for the Leader. Then **For later dungeons**: a prequest chain to start now for a
-  dungeon of a later chapter, once you reach its first step's level (a chain you have started comes first, with its step). Then **If you like**: the next chapter's dungeons that may be run now (From the next
+  come first, lowest levels first; the first one not cleared says **Recommended next**, and a cleared one stays,
+  ticked. Then the chapter's Required
+  **milestones**, with **Tick off** for the Leader. Then one line for the prequest chains of later chapters'
+  dungeons you can start now ("2 chains for later dungeons open now"): point at it to see them, and a click opens them
+  under Start early on the Quests page. Then **If you like**: the next chapter's dungeons that may be run now (From the next
   chapter) and the Optional milestones. A click on a row opens [the dungeon's page](#the-dungeon-pages).
 - **All chapters**: the whole journey (later chapters can stay hidden until reached).
 - The **level track**, where the Adventurers stand (below the floor, ready, at the cap, over the cap, away) and the room
-  for the dungeon quests.
+  for the dungeon quests. A newcomer catching up holds nobody back: one grey line under the list.
 - **Clears are picked up from boss kills** (no clicking needed). A message with the dungeon's picture and who was in
   the group tells everyone the moment the last needed boss dies; Adventurers outside the group hear it when the group
   leaves the instance.
@@ -112,8 +113,9 @@ The **Quests** page has four tabs:
   pick up (**Pick up and join**), grouped by zone with the zone you are in first, with everyone's progress and what you can do: **Ask to group up**, Invite to group, or
   the game's **Share quest**.
 - **Quest chains** learned as the fellowship plays, or all of them from the start with Questie installed.
-- **Dungeon quests**: your dungeon quest log. **Under way** lists the chains and quests you have started, **Open now**
-  the ones you can start at your level, in the order of the journey, each with your next step and where it starts.
+- **Dungeon quests**: your dungeon quest log. **First** lists this chapter's chains and quests, to finish first, and
+  **Start early** the later chapters' you have started or can start at your level, in the order of the journey. In
+  each dungeon the ones you have started come first, each with your next step and where it starts.
 - **Attunements and keys** up to 60 (Onyxia, Upper Blackrock Spire, Scholomance,
   Blackrock Depths, Stratholme, Dire Maul and more): a grid of who has done what, and each one's steps.
 
@@ -128,6 +130,10 @@ and its tooltip names the dungeon and chapter, or the goal.
 Plan times to play together: **Schedule** a Gathering with a time and a note, everyone answers Yes, Maybe or No, and
 the page shows who is coming and the week ahead as seven day cards, like the game's calendar. A reminder pops up before it starts, and the Overview and the
 tracker show the next one.
+
+**When most of you play**: a day without a Gathering says when most of the fellowship plays ("3 of you play around
+20:00"), and Schedule starts at that hour, on the dungeon to run next. Each account shares only the hours of the
+week it played in the last two weeks; Settings → Gatherings → Share when I play turns it off.
 
 ![Gatherings](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/gatherings.jpg)
 
