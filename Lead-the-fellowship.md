@@ -2,7 +2,7 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
 
 - [Create a fellowship](#create-a-fellowship)
 - [Shape the journey](#shape-the-journey)
-- [Manage the fellowship](#manage-the-fellowship)
+- [The Leader's tools](#the-leaders-tools)
 - [The rulebook and votes](#the-rulebook-and-votes)
 - [Guild Master tournament](#guild-master-tournament)
 
@@ -38,9 +38,10 @@ Five steps, and you can change everything later except the challenges:
 
 ![Journey Admin: the ruler, the chapters with their dungeons, and the chosen chapter](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/journey-editor.jpg)
 
-## Manage the fellowship
-The Leader's **Manage** page: every Adventurer with **Make leader**, **Mark away** and **Remove** (each asks first),
-and the fellowship's name, banner colour and emblem. Invites are on the Adventurers page.
+## The Leader's tools
+On the Adventurers page, each card has a **⋯** for the Leader: **Mark away**, **Make a Friend of the fellowship**,
+**Make leader** and **Remove** (each asks first). A click on the fellowship's banner changes its name, banner colour
+and emblem. Invites are on the same page, for everyone.
 
 What needs the Leader's attention is in the inbox; the rules are edited on [the Rules page](#the-rulebook-and-votes).
 

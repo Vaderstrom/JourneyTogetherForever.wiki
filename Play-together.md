@@ -66,8 +66,9 @@ fellowship).
   chain share one row.
   Every dungeon's quests, where they start and the chains before them are built in, the same for everyone in the
   fellowship. A toast tells you when a dungeon's
-  first quest opens to you. **Show on map** opens the world map with a gold ring where a quest starts, and a numbered
-  ring for each step of its chain (the next one glows). Click a ring to set a waypoint and follow it.
+  first quest opens to you. **Show on map** opens a map of the zone in the book, under the quest, with a gold ring where
+  it starts, a numbered ring for each step of its chain (the next one glows) and the faces of the Adventurers on it;
+  each step has its own button too. Click a ring to set a waypoint and follow it, or open the game's map.
 
 ![The Deadmines' page: the story, the bosses, Who is ready, and Destruction in Deadmines' nine prequest steps](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/dungeon-page.jpg)
 
@@ -108,21 +109,27 @@ fellowship).
 ![The Adventurers page](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/adventurers.jpg)
 
 ## Quests and attunements
-The **Quests** page has four tabs:
-- **Shared quests**: quests you and other Adventurers have (**Together now**) and quests they have that you could
-  pick up (**Pick up and join**), grouped by zone with the zone you are in first, with everyone's progress and what you can do: **Ask to group up**, Invite to group, or
-  the game's **Share quest**.
-- **Quest chains** learned as the fellowship plays, or all of them from the start with Questie installed.
+The **Quests** page has three tabs:
+- **Together**: the quests and chains you share with other Adventurers, in three parts: **Do together now**, **You
+  could join** and **They could join you** (your quests another Adventurer could pick up). Each is a short row with its
+  level or step and the faces of who has it. A quest's page starts with the answer (who to do it with, or for a chain
+  how far apart you are), then **Ask to group up**, Invite to group or the game's **Share quest**, a map of its zone
+  with everyone on it, and where everyone stands.
 - **Dungeon quests**: your dungeon quest log. **First** lists this chapter's chains and quests, to finish first, and
   **Start early** the later chapters' you have started or can start at your level, in the order of the journey. In
-  each dungeon the ones you have started come first, each with your next step and where it starts.
+  each dungeon the ones you have started come first, each as on its dungeon's page: where it starts, and every step of
+  its chain.
 - **Attunements and keys** up to 60 (Onyxia, Upper Blackrock Spire, Scholomance,
   Blackrock Depths, Stratholme, Dire Maul and more): a grid of who has done what, and each one's steps.
 
 The game's quest log marks each quest that matters to the journey (a dungeon quest, a step of its chain or a goal),
-and its tooltip names the dungeon and chapter, or the goal.
+and its tooltip names the dungeon and chapter, or the goal. A quest you share has a small fellowship crest after its
+title, and a short Journey Together section in its text: who has it, how far each one is, who could join you, the
+answer and **Ask to group up**. The world map shows the Adventurers on that quest where they stand, and the
+fellowship's crest in its top right corner opens the book at the Chapter or Quests page. Settings → **In the game's
+quest log and map** turns it all off.
 
-![Quests: the quests you share, by zone, with everyone's progress](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/quests.jpg)
+![Quests: the Together tab, the quests you share by zone with the faces of who has them](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/quests.jpg)
 
 ![Attunements: who has done which steps](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/attunements.jpg)
 

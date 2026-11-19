@@ -19,6 +19,8 @@ honest from level 1.
 
 ![The rulebook's challenges: who broke what, the Ring-bearer, the race clock, and where the challenges stand](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/challenges-rulebook.jpg)
 
+- **On your own**, the challenges one player can take on have their own names: **Self-found**, **Self-crafted**,
+  **Hardcore** and **Ironman**.
 - **The Fallen**: an Adventurer whose last life is spent stays in the fellowship, honoured with a memorial page, and
   may bring a new character who starts at level 1. Each Adventurer can light a candle on the memorial once.
 

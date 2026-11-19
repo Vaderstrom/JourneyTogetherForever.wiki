@@ -14,8 +14,7 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
   questing), Focus now, **For the journey** (up to three next steps for your dungeon quests and the chapter's goals), dungeons cleared, who is online, the next Gathering, shared quests, your next duel and
   your inbox, each line with its icon. It starts as a panel you drag anywhere, which can hide until you point at it;
   or put it under the game's quest tracker, as one more section in the game's own look that moves and folds with the
-  game's list. Hold Ctrl to drag it by any line, or out from under the game's list. With ForeverCore it is one
-  section of ForeverCore's quest column, under the quests.
+  game's list. Hold Ctrl to drag it by any line, or out from under the game's list.
 - **Picture after a final boss**: Take a picture (with or without the interface) or open the group photo, right
   there in the dungeon.
 - The **inbox** in the header: invitations, votes, Gatherings, asks to group up, the tournament, and for the Leader
@@ -27,7 +26,8 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
 ![The tracker under the game's quest tracker](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/tracker.jpg)
 
 ## Look and settings
-- The book: a leather book with parchment pages and art for every page, in the game's own look (its fonts, buttons
+- The book: a leather book whose pages are the game's own spell book paper (the one-sheet pages keep the parchment),
+  with art for every page, in the game's own look (its fonts, buttons
   and frames). Drag the corner to resize it (80% to 120%), or go **full screen**, edge to edge.
 - **Themes**: Journal, Night, and Faction (Alliance blue or Horde red).
 - A **setup guide** the first time (it asks where you want the tracker), then **Show me around**: a short first tour
