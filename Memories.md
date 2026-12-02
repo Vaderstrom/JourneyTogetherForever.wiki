@@ -22,6 +22,8 @@ The **Chronicle** has three tabs:
 
 ![Moments](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/moments.jpg)
 
+![The Chronicle: every run, whether it counted, and the session recaps](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/chronicle.jpg)
+
 ## Group photo
 The interface hides and the whole fellowship stands together in 3D on the whole screen, everyone at their true
 size, up to six in a row and as many rows as needed. Choose a **pose** for everyone or one person (Cheer, Salute,

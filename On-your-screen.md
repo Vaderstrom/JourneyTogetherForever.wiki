@@ -1,7 +1,26 @@
 Part of [Features](Features). New here? Start with [how it works](Home#how-it-works).
 
+- [A book, or part of the game](#a-book-or-part-of-the-game)
 - [Toasts, the tracker and the picture moment](#toasts-the-tracker-and-the-picture-moment)
 - [Look and settings](#look-and-settings)
+
+## A book, or part of the game
+The first time on each character, you choose where Journey Together lives:
+- **The Journey Together Book Addon**: its own book. **Window: Book** (the start for new players) is an open leather
+  book, its pages turned by ribbons, and the book and the tracker are one: closing the book sends its cover to the
+  tracker, and opening it swings the cover open again. **Window: Frame** keeps the pages in a frame.
+- **With game UI integration**: its pages inside the game's own windows. The world map gets four tabs of the game's
+  kind, **Map, Chapter, Dungeons and Quests**, with a crest on each of the chapter's dungeon entrances; the Social
+  window an **Adventurers** tab; the Professions window a **Crafting** tab, and a recipe's details who in the
+  fellowship makes or needs it; the game's calendar shows the Gatherings. Right-click a player to invite them to the
+  fellowship, the Esc menu has a Journey Together button, and the game's Settings → AddOns has the same settings as
+  the book's.
+
+Settings → In the game → Where it lives changes it, with a tick for each place.
+
+![The world map's Chapter tab: the book's page inside the game's map window](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/game-map.jpg)
+
+![The Social window's Adventurers tab](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/game-social.jpg)
 
 ## Toasts, the tracker and the picture moment
 - **Toasts**: a banner when a chapter unlocks, everyone reaches the floor, a dungeon is cleared, an Adventurer
@@ -21,10 +40,6 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
   what needs their attention. Its count is only what waits for your answer; a notice that asks none is listed after
   them, dimmed, with a button to where it is handled.
 
-![A big banner: Chapter IV unlocked](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/chapter-unlocked.jpg)
-
-![The tracker under the game's quest tracker](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/tracker.jpg)
-
 ## Look and settings
 - The book: a leather book whose pages are the game's own spell book paper (the one-sheet pages keep the parchment),
   with art for every page, in the game's own look (its fonts, buttons
@@ -38,5 +53,7 @@ Part of [Features](Features). New here? Start with [how it works](Home#how-it-wo
   your chapter, your level against the floor and the cap, the Inbox and the next Gathering. A **key**, Shift+J unless the game uses it already, opens the book at the page you
   choose (Options → Keybindings → Journey Together Forever). Button collectors can gather the minimap button, and the addon is in the game's addon compartment.
 - **What's New**: once after an update, a page over the book with the update's news. `/jtf news` shows it again.
+
+![Settings: folding sections for the book, the game, the tracker and every banner](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/settings.jpg)
 
 ![What's New, once after each update](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/whats-new.jpg)

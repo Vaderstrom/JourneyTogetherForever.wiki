@@ -1,13 +1,17 @@
-Level together. Chapter by chapter.
+**Level to 60 with your friends. Nobody runs ahead, nobody falls behind.**
 
-A World of Warcraft addon for a group of friends who want to level from 1 to 60 together, without anyone running ahead
-or falling behind. You create a **fellowship**, invite your Adventurers, and walk the road to 60 as a book of
-**chapters**. Each chapter has a level floor, a level cap and the dungeons you clear as a group. When the chapter is
-done, the next one opens for everyone.
+A World of Warcraft addon for leveling together: your friends, your party, a duo or a whole group of one faction.
+You create a **fellowship**, invite your group in one click, and walk the road to 60 as a book of **chapters**. Each
+chapter has a level floor, a level cap and the dungeons you clear as a group. When the chapter is done, the next one
+opens for everyone.
 
 Built for **WoW Forever**.
 
-![The Overview: where we stand, Focus now, Since last time and Coming up](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/overview.jpg)
+![The tracker under the game's quest tracker: the chapter, your next step and who is online](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/tracker.jpg)
+
+![The Chapter page: the stage track, the dungeons and who has cleared what](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/chapter.jpg)
+
+![A big banner: Chapter IV unlocked](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/chapter-unlocked.jpg)
 
 **At a glance**
 - **Chapters, not a race**: the road to 60 in chapters, each with a floor, a cap and dungeons you clear together.
@@ -19,13 +23,17 @@ Built for **WoW Forever**.
   the fellowship is founded.
 - **Your story, kept**: a Chronicle of every run, Firsts as a cabinet of medals, and Moments with who was there.
 - **A group photo**: the whole fellowship in 3D on the whole screen, with poses and backdrops.
+- **Around the campfire**: who in the fellowship can craft what, the camp you can build together, and nine games by
+  the fire, also with players near your campfire who are not in the fellowship.
+- **A book, or part of the game**: an open leather book of its own, or its pages inside the game's own map, Social,
+  Professions and calendar windows.
 - **Your fellowship, your way**: your own journey, a rulebook anyone can propose changes to, Gatherings, a Guild
   Master tournament and posts to your Discord.
 - **Or on your own**: follow the journey alone, with your own journey and challenges, until you find a fellowship.
 
 ## In this wiki
-- **[Features](Features)**: everything the addon does, with pictures, on 5 pages:
-  [Play together](Play-together), [Challenge modes](Challenge-modes), [Lead the fellowship](Lead-the-fellowship), [Memories](Memories), [On your screen](On-your-screen).
+- **[Features](Features)**: everything the addon does, with pictures, on 6 pages:
+  [Play together](Play-together), [Around the campfire](Around-the-campfire), [Challenge modes](Challenge-modes), [Lead the fellowship](Lead-the-fellowship), [Memories](Memories), [On your screen](On-your-screen).
 - On this page: [how it works](#how-it-works), [commands](#commands),
   [playing at different times](#playing-at-different-times), [status](#status), [install](#install) and
   [license and credits](#license-and-credits).
