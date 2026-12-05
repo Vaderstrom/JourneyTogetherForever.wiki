@@ -18,7 +18,7 @@ The first time on each character, you choose where Journey Together lives:
 
 Settings → In the game → Where it lives changes it, with a tick for each place.
 
-![The world map's Chapter tab: the book's page inside the game's map window](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/game-map.jpg)
+![A dungeon's quests inside the game's map window](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/game-map.jpg)
 
 ![The Social window's Adventurers tab](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/game-social.jpg)
 
@@ -28,9 +28,10 @@ Settings → In the game → Where it lives changes it, with a tick for each pla
   moments (a chapter unlocked, the journey complete) show first in the middle of the screen, like the game's Level Up
   banner. Each can be turned off, and you can drag them where you like, or hold Ctrl and drag one while it shows.
   Click one to open the page it is about. A toast that names quests to pick up has **Show on map**: a numbered mark
-  on the world map where each one starts.
+  on the world map where each one starts. **On your quest here too**: when an Adventurer online, not in your group,
+  is in your zone on one of your quests ("Brannic is on Gnoll Paws here too."), with **Invite**.
 - **The tracker**: the chapter, where you stand (with a little bar to the floor or the cap and where to stop
-  questing), Focus now, **For the journey** (up to three next steps for your dungeon quests and the chapter's goals), dungeons cleared, who is online, the next Gathering, shared quests, your next duel and
+  questing), Focus now, **For the journey** (up to three next steps for your dungeon quests and the chapter's goals), dungeons cleared, who is online, the next Gathering, who is on one of your quests in your zone ("Brannic: Gnoll Paws, here"; a click invites them), your next duel and
   your inbox, each line with its icon. It starts as a panel you drag anywhere, which can hide until you point at it;
   or put it under the game's quest tracker, as one more section in the game's own look that moves and folds with the
   game's list. Hold Ctrl to drag it by any line, or out from under the game's list.

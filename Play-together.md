@@ -70,6 +70,10 @@ A dungeon's page has two tabs, **The dungeon** and **Quests**.
   online and not ready, once a day. A quest to pick up that another Adventurer has counts as ready: they can share it
   at the entrance ("Pata shares 2 quests at the entrance"). Inside the dungeon, a toast asks you to share a quest
   someone in your group still lacks.
+- **The run**, the first row of the Quests tab, and where it opens on its own: whether all the dungeon's quests fit
+  one run and from what level ("All 7 quests in one run once everyone is level 16."), then the way there, a numbered
+  stop per zone with each quest giver and what to take, the dungeon last. **Show on map** marks every stop. After the
+  run it is the way to hand them in ("Hand in 7 quests, in 2 stops.").
 - Its quests for your side, in the order you act: **1. Prequest chains** (the chain before a dungeon quest, folded to the
   step you are on), **2. Pick up before you go** and **3. Starts inside**, each with where it starts, where you stand
   when there is something to say (in your log, ready to hand in, done), and the level only while it is not open to
@@ -83,7 +87,7 @@ A dungeon's page has two tabs, **The dungeon** and **Quests**.
 
 ![The Deadmines' page: the story, the bosses and Who is ready](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/dungeon-page.jpg)
 
-![A dungeon's Quests tab: the quest's card with the map of its zone in the book](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/dungeon-quests.jpg)
+![A dungeon's Quests tab: a quest's card and its place on the map of the zone](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/dungeon-quests.jpg)
 
 ## Nobody left behind
 - **Help runs**: a group with someone below the floor counts as a fellowship run.
@@ -129,7 +133,7 @@ A dungeon's page has two tabs, **The dungeon** and **Quests**.
   **Follow** another character's fellowship live while you play an alt (also one made today), and **take that
   character's place** in the fellowship with the same rank and roles.
 
-![The Adventurers page](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/adventurers.jpg)
+![The Adventurers page: who is online, away or offline, and a Friend of the fellowship](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/adventurers.jpg)
 
 ![Open to group up: your card ticked, and the mark by an Adventurer's name](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/open-to-group.jpg)
 
@@ -141,18 +145,22 @@ The **Quests** page has three tabs:
   could join** and **They could join you** (your quests another Adventurer could pick up). Each is a short row with its
   level or step and the faces of who has it. A quest's page starts with the answer (who to do it with, or for a chain
   how far apart you are), then **Ask to group up**, Invite to group or the game's **Share quest**, a map of its zone
-  with everyone on it, and where everyone stands.
+  with everyone on it, and where everyone stands, with each objective's count for each Adventurer ("Pata · Gnoll Paw
+  1/4 · Riverpaw Gnoll slain 6/8"). A quest you could join says who can share it with you ("Brannic can share it with
+  you: group up."), and **Ask to group up** asks them to share it. A group quest says how many it is for.
 - **Dungeon quests**: your dungeon quest log. **First** lists this chapter's chains and quests, to finish first, and
   **For later dungeons** the later chapters' you have started or can start at your level, then those that open within 5
   levels, their level in red, in the order of the journey: one
   line per dungeon ("Blackfathom Deeps · Chapter IV · 4 quests open to you"), a click opens its quests. In each dungeon
   the ones you have started come first, each as on its dungeon's page: where it starts, and every step of its chain.
+  A dungeon of an earlier chapter the fellowship left behind shows under **From earlier chapters**, with only the
+  quests you hold and the chains under way there.
 - **Attunements and keys** up to 60 (Onyxia, Upper Blackrock Spire, Scholomance,
   Blackrock Depths, Stratholme, Dire Maul and more): a grid of who has done what, and each one's steps.
 
 The game's quest log marks each quest that matters to the journey (a dungeon quest, a step of its chain or a goal),
 and its tooltip names the dungeon and chapter, or the goal. A quest you share has a small fellowship crest after its
-title, and a short Journey Together section in its text: who has it, how far each one is, who could join you, the
+title, and a short Journey Together section in its text: who has it, each one's objective counts, who could join you, the
 answer and **Ask to group up**. The world map shows the Adventurers on that quest where they stand, and the
 fellowship's crest in its top right corner opens the book at the Chapter or Quests page. Settings → **In the game's
 quest log and map** turns it all off.

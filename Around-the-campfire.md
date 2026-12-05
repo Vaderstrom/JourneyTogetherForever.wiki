@@ -29,7 +29,9 @@ over the chat). The interface fades but the chat, the camera comes close and swa
 scene: at the screen's foot a slim bar with the nine games and a plate for each player at the fire. Pick a game and
 a panel just its size rises from the bar.
 - **1v1**: Dice duel, Deathroll, Sword, Shield, Spell, Tic-tac-toe and Four in a row, challenged like a duel.
-- **Open to everyone at the fire**: the Lore quiz, Liar's dice, Twenty-one and the Murloc race, for 2 to 6.
+- **Open to everyone at the fire**: the Lore quiz, Liar's dice, Twenty-one and the Murloc race, for 2 to 6. The
+  Lore quiz asks about each zone's story and Warcraft's; after the round it lists every question with its answer and
+  **Read more** in Lore Forever.
 - Everyone at the fire can watch a game. Wins go to the Chronicle's Summary, and the fellowship's first win is a
   moment.
 - **Players outside the fellowship** who have the addon and sit near your fire play with you as guests; their wins,
@@ -37,4 +39,4 @@ a panel just its size rises from the bar.
 - Sitting or lying already (in your sleeping bag, say)? You stay as you are. Moving, a fight or **Leave the games**
   ends it; drag the world to turn the camera, and drag the bar by its handle to move it.
 
-![By the fire: Liar's dice over the world, the bar with the games and the players at the fire](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/campfire.jpg)
+![By the fire: your campfire, its bar with Campfire games and the players around it](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/campfire.jpg)
