@@ -11,7 +11,8 @@ Five steps, and you can change everything later except the challenges:
 1. **Fellowship**: the name, your role, how many you will be (Duo, Trio, Party, Large or any size; it picks the
    rules that fit) and the banner: a colour and an emblem from picture crests and 16 heraldic emblems.
 2. **Play style**: Relaxed, Together or Strict, each shown as a strip of levels: below the floor, slack, floor to
-   cap, fellowship runs only, over the cap. Or fine-tune every rule yourself.
+   cap, fellowship runs only, over the cap; or **Own pace**, each Adventurer through the chapters alone. Or fine-tune
+   every rule yourself.
 3. **Journey**: Forever, Classic, Short chapters, Long chapters, or **your own journey** (one more step: the journey editor).
 4. **Challenges**: none, or any of [the challenge modes](Challenge-modes), on three banners side by side.
 5. **Review**: everything as rows, each with Change, then Create the fellowship.
@@ -49,7 +50,8 @@ What needs the Leader's attention is in the inbox; the rules are edited on [the 
 - The **Rules** page is the fellowship's rulebook: six numbered articles in plain sentences, today's values in colour
   (Leveling together, Dungeon runs, Away, If the Leader is away, The book, Guild Master tournament).
 - **Any Adventurer can propose a change**, and everyone votes Yes or No. It passes when more than half say Yes (away
-  Adventurers are not counted), or ends after 3 days.
+  Adventurers are not counted), or ends after 3 days. A vote to [go on without an Adventurer](Play-together#nobody-left-behind)
+  who has held the chapter for a week is under Open votes too.
 - The Leader presses **Edit the rules** on the Rules page, changes them on a draft and presses **Publish**, in a bar
   at the foot of the page that never scrolls; everyone gets a toast and a line in the Chronicle.
 - The rules: floor and cap allowance, **Everyone to the cap first** (the next chapter opens only once the dungeons

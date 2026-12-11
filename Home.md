@@ -53,6 +53,12 @@ Built for **WoW Forever**.
   **Optional** (it never holds anyone back).
 - Stay at or below the cap until the chapter is done. The rules say how strict that is, and fellowship runs may take
   you a level further.
+- **Own pace**, the fourth play style: each Adventurer moves through the chapters alone. Your chapter is the first
+  whose dungeons you have not cleared yourself in runs that count, and levels hold nobody: each chapter shows its
+  dungeons' best levels as a guide instead of a floor and cap. Each dungeon row names who still needs it, with
+  **Invite** while one of them is online; Where we stand lists everyone by chapter, and the Chronicle writes when each
+  finishes a chapter. Switching to it, or joining, you start in the chapter of your level; back in a shared style,
+  everyone goes to the chapter of whoever is furthest behind. It can be picked once everyone counted has this version.
 - **Joining**: someone in a fellowship invites you by name, and the invitation shows on the **Join a fellowship** page
   and in your inbox. Choose your role and **Accept**. **Leaving** is a button on the Adventurers page; when the Leader
   leaves, the next Adventurer leads and the journey goes on for everyone else.

@@ -26,10 +26,21 @@ The **Chronicle** has three tabs:
 
 ## Group photo
 The interface hides and the whole fellowship stands together in 3D on the whole screen, everyone at their true
-size, up to six in a row and as many rows as needed. Choose a **pose** for everyone or one person (Cheer, Salute,
-Bow, Dance and more), a **backdrop** (the world, a studio, the chapter's picture, the dungeon), names and a caption
-with the crest. Over the world, **Look around** lets you walk and turn to find the place. **Take the photo** saves a
-screenshot without the controls. The game can only draw Adventurers who are near you; the others are left out.
+size, up to six in a row and as many rows as needed. A **Scene** in the bar sets the backdrop and its light at once
+(The world, Studio, The chapter, The dungeon, A tavern, Camp at night, On the road, A throne hall), and **Change…**
+opens a side panel with a tab for each part:
+- **Backdrop**: the world, a dark or light studio, the fellowship's colours, the chapter's picture, the dungeon's
+  loading screen and four painted sets (a tavern, the camp at night, a road, a throne hall).
+- **Light**: day, dusk, night, a campfire's glow or as the world is.
+- **Frame**: none, the Chronicle page, the game's gold frame or the book's leather.
+- **Poses**: one for everyone or each Adventurer's own (Cheer, Salute, Bow, Dance, Applaud, Talk, Shout, Asleep and
+  more; one a model lacks is left out), **Weapons drawn**, **Move people** (drag anyone) and **Back in a row**.
+- **Props**: hunters' and warlocks' pets at their side, a step behind, drawn as the game's Stable draws them, and
+  with **Mounts** ticked everyone on their last ride (with Share my gear off, yours is not sent).
+
+Names and a caption with the crest are in the bar. Over the world, **Look around** lets you walk and turn to find the
+place. **Take the photo** saves a screenshot without the controls. The choices are remembered on every character;
+poses open at Stand. The game can only draw Adventurers who are near you; the others are left out.
 
 ![The group photo over the world (the screenshot tour's pretend Adventurers wear your looks)](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/group-photo.jpg)
 

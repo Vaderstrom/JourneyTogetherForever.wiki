@@ -102,9 +102,20 @@ A dungeon's page has two tabs, **The dungeon** and **Quests**.
 - **Away**: anyone can mark themselves away for a break, and an Adventurer not seen for 14 days (a rule) counts as
   away, so nobody waits for them.
 - **If the Leader is away** for the rule's number of days, the Adventurer who joined first takes over.
+- **Go on without them**: when an Adventurer has held the chapter for a week (below the floor, without a clear the
+  rules need, or below the cap with Everyone to the cap first), any other Adventurer can start a vote on the Rules
+  page to go on while they are away. It passes like a rule vote. They are away until their next login, then catch up
+  like a newcomer and hold nobody until they reach the floor. **Focus now** on the Overview says when you can vote.
 - **Friend of the fellowship**: someone who plays along now and then. A Friend fills a slot in a dungeon run but never
   counts for the floor, the votes, the firsts, the tournament or the challenges. Invite them as one, or become one
   yourself; the Leader can also make a member one. Back to Adventurer at or below the chapter's cap.
+- **A Friend of another fellowship**: an Adventurer invited as a Friend of the fellowship by another fellowship stays
+  in their own. **My fellowships**, the small arrow after the fellowship's name on the book's banner, turns the book
+  to the other fellowship, where you can do everything a Friend can; **Back to your own** turns it back. Your tracker,
+  banners and the game's windows stay on your own; from the other you only get its Gatherings, asks to group up and a
+  small banner when it opens a chapter. Each fellowship's card for you names the other ("from Tour", "Also a Friend
+  of The Lion's Oath"). A second invite as a Friend says you stop being a Friend of the first; if you leave your own,
+  the other becomes your fellowship.
 
 ![The Chapter page with a newcomer catching up](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/catching-up.jpg)
 
@@ -143,11 +154,20 @@ A dungeon's page has two tabs, **The dungeon** and **Quests**.
 The **Quests** page has three tabs:
 - **Together**: the quests and chains you share with other Adventurers, in three parts: **Do together now**, **You
   could join** and **They could join you** (your quests another Adventurer could pick up). Each is a short row with its
-  level or step and the faces of who has it. A quest's page starts with the answer (who to do it with, or for a chain
-  how far apart you are), then **Ask to group up**, Invite to group or the game's **Share quest**, a map of its zone
-  with everyone on it, and where everyone stands, with each objective's count for each Adventurer ("Pata · Gnoll Paw
-  1/4 · Riverpaw Gnoll slain 6/8"). A quest you could join says who can share it with you ("Brannic can share it with
-  you: group up."), and **Ask to group up** asks them to share it. A group quest says how many it is for.
+  level or step and the faces of who has it; the open quest has a gold bar. A quest's page says first where to pick it
+  up ("Pick it up: Scout Riell, Westfall"), with **Set waypoint**; in your log, where it is from, and once every
+  objective is done, where to hand it in. Then a map of its zone with everyone on it, every time: where the game has
+  no map of the zone, the map above it, with the place moved onto it; a quest done inside a dungeon marks the
+  dungeon's entrance; with no place known, your continent and who is on it. Under the map, two tabs:
+  - **Together**: the answer (who to do it with, or for a chain how far apart you are), then **Ask to group up**,
+    Invite to group or the game's **Share quest**, and where everyone stands, with each objective's count for each
+    Adventurer ("Pata · Gnoll Paw 1/4 · Riverpaw Gnoll slain 6/8"). A quest you could join says who can share it with
+    you ("Brannic can share it with you: group up."), and **Ask to group up** asks them to share it. A group quest
+    says how many it is for.
+  - **The quest**: its objectives, its story in full and its rewards as the game's quest log shows them: the items
+    with their icons and the game's tooltip, a choice marked "Choose one of these:", then XP, money and reputation.
+    For a quest you do not have yet, what is known: the objectives the others are on, and a dungeon quest's objective
+    and rewards.
 - **Dungeon quests**: your dungeon quest log. **First** lists this chapter's chains and quests, to finish first, and
   **For later dungeons** the later chapters' you have started or can start at your level, then those that open within 5
   levels, their level in red, in the order of the journey: one
@@ -156,7 +176,10 @@ The **Quests** page has three tabs:
   A dungeon of an earlier chapter the fellowship left behind shows under **From earlier chapters**, with only the
   quests you hold and the chains under way there.
 - **Attunements and keys** up to 60 (Onyxia, Upper Blackrock Spire, Scholomance,
-  Blackrock Depths, Stratholme, Dire Maul and more): a grid of who has done what, and each one's steps.
+  Blackrock Depths, Stratholme, Dire Maul and more): a grid of who has done what, and each one's steps. Each is also on
+  the page of the raid or dungeon it is for (the Seal of Ascension on Upper Blackrock Spire, the Shadowforge Key on
+  Blackrock Depths). **Track**, here or on that page, puts its next step first among the tracker's For the journey
+  lines, and its quests get the journey's mark in the game's quest log; **Stop tracking** unpins it.
 
 The game's quest log marks each quest that matters to the journey (a dungeon quest, a step of its chain or a goal),
 and its tooltip names the dungeon and chapter, or the goal. A quest you share has a small fellowship crest after its
@@ -181,10 +204,16 @@ week it played in the last two weeks; Settings → Sharing → Share when I play
 ![Gatherings](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/gatherings.jpg)
 
 ## The Endgame and raids
-When the last chapter is complete, **the Endgame** opens: WoW Forever's raids (Barrow Deeps, Hyjal Summit and
-Onyxia's Lair, from 9 December 2026; more as Blizzard announces them), each with who is attuned, every boss with how many
-Adventurers have killed it, and **Find group** for the raid. A raid not open yet shows its picture and a countdown
-("Opens in 33 days"). To look through the raids before then, Settings → Dungeons and raids → Raids page: Show all puts
-**Raids** in the sidebar from the start.
+Raids open for each Adventurer on their own, before the journey is done: once you can start a raid's attunement
+(Onyxia's Lair: Alliance from 50, Horde from 55), at its level when it has none (Barrow Deeps and Hyjal Summit: 60),
+or when your journey is complete; and only from its date (WoW Forever's raids from 9 December 2026, more as Blizzard
+announces them). **Raids** comes into the sidebar with the first raid open for you and shows every raid, the ones
+open for you first, the others greyed with why on their ribbon ("Attunement from level 55", "Opens at level 60").
+Each has who is attuned, every boss with how many Adventurers have killed it, and **Find group**; a kill counts when
+the raid is open for the Adventurer whose addon reports it. A raid's page has two tabs, **The raid** and **Quests**:
+its attunement first, each step with the faces of who is on it, then the raid's quests (Onyxia's Lair: Victory for
+the Alliance, Victory for the Horde). When the last chapter is complete, **the Endgame** opens: the raids are open
+for everyone. To look through the raids before any opens for you, Settings → Dungeons and raids → Raids page: Show
+all puts **Raids** in the sidebar from the start.
 
 ![The Endgame: raids](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/raids.jpg)

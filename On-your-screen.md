@@ -16,7 +16,10 @@ The first time on each character, you choose where Journey Together lives:
   fellowship, the Esc menu has a Journey Together button, and the game's Settings → AddOns has the same settings as
   the book's.
 
-Settings → In the game → Where it lives changes it, with a tick for each place.
+Settings → In the game → Where it lives changes it. Under it, a tick for each part Journey Together adds to the
+game's windows, grouped by window: the map's tabs and dungeon flags, the quest log's marks, the Adventurers tab, the
+Crafting tab and the recipe's part, banners and the calendar, menus and the tooltip line, the Esc menu's button and
+the game's Settings. A window's tick turns all its parts on or off; with every part off it is the book alone.
 
 ![A dungeon's quests inside the game's map window](https://raw.githubusercontent.com/Vaderstrom/JourneyTogetherForever/main/.github/screenshots/game-map.jpg)
 
@@ -31,7 +34,7 @@ Settings → In the game → Where it lives changes it, with a tick for each pla
   on the world map where each one starts. **On your quest here too**: when an Adventurer online, not in your group,
   is in your zone on one of your quests ("Brannic is on Gnoll Paws here too."), with **Invite**.
 - **The tracker**: the chapter, where you stand (with a little bar to the floor or the cap and where to stop
-  questing), Focus now, **For the journey** (up to three next steps for your dungeon quests and the chapter's goals), dungeons cleared, who is online, the next Gathering, who is on one of your quests in your zone ("Brannic: Gnoll Paws, here"; a click invites them), your next duel and
+  questing), Focus now, **For the journey** (up to three next steps for your dungeon quests and the chapter's goals, then an attunement or key you can start, or the one you **Track**, with a raid quest in your log), dungeons cleared, who is online, the next Gathering, who is on one of your quests in your zone ("Brannic: Gnoll Paws, here"; a click invites them), your next duel and
   your inbox, each line with its icon. It starts as a panel you drag anywhere, which can hide until you point at it;
   or put it under the game's quest tracker, as one more section in the game's own look that moves and folds with the
   game's list. Hold Ctrl to drag it by any line, or out from under the game's list.
