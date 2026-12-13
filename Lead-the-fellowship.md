@@ -41,8 +41,9 @@ Five steps, and you can change everything later except the challenges:
 
 ## The Leader's tools
 On the Adventurers page, each card has a **⋯** for the Leader: **Mark away**, **Make a Friend of the fellowship**,
-**Make leader** and **Remove** (each asks first). A click on the fellowship's banner changes its name, banner colour
-and emblem. Invites are on the same page, for everyone.
+**Make leader** and **Remove** (each asks first). The Adventurer who founded the fellowship has **Take back the
+lead** in the ⋯ on their own card, any time; the Chronicle writes it and the others see a banner. A click on the
+fellowship's banner changes its name, banner colour and emblem. Invites are on the same page, for everyone.
 
 What needs the Leader's attention is in the inbox; the rules are edited on [the Rules page](#the-rulebook-and-votes).
 

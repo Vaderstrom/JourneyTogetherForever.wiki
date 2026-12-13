@@ -101,7 +101,9 @@ A dungeon's page has two tabs, **The dungeon** and **Quests**.
 - Going over the cap is written to the Chronicle.
 - **Away**: anyone can mark themselves away for a break, and an Adventurer not seen for 14 days (a rule) counts as
   away, so nobody waits for them.
-- **If the Leader is away** for the rule's number of days, the Adventurer who joined first takes over.
+- **If the Leader is away** for the rule's number of days, the Adventurer who joined first takes over, once their
+  addon has heard another Adventurer since they logged in. The Adventurer who founded the fellowship can always take
+  back the lead.
 - **Go on without them**: when an Adventurer has held the chapter for a week (below the floor, without a clear the
   rules need, or below the cap with Everyone to the cap first), any other Adventurer can start a vote on the Rules
   page to go on while they are away. It passes like a rule vote. They are away until their next login, then catch up
