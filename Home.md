@@ -45,7 +45,8 @@ Built for **WoW Forever**.
   *Heroes Awaken, 15-21* or *The Wailing and the Wolf, 21-25*. The Forever journey, with every
   dungeon, has 15 chapters; the Classic journey, only Classic's own dungeons, has 12.
 - Each chapter has a **floor** (the lowest level) and a **cap** (the highest). Its **dungeons open** when every
-  Adventurer has reached the floor. The chapter is **complete** when its dungeons are cleared; a chapter without
+  Adventurer has reached the floor (with the rule **Wait for the floor** off, they open at once and the floor is a
+  level to reach). The chapter is **complete** when its dungeons are cleared; a chapter without
   dungeons is complete when everyone has reached the cap. Then the next chapter opens for the whole fellowship.
 - A dungeon is **cleared** for you once you were in the group for every boss that counts, in one run or over
   several. A boss kill counts when enough Adventurers of the fellowship are in the group (4 by default).

@@ -55,7 +55,8 @@ What needs the Leader's attention is in the inbox; the rules are edited on [the 
   who has held the chapter for a week is under Open votes too.
 - The Leader presses **Edit the rules** on the Rules page, changes them on a draft and presses **Publish**, in a bar
   at the foot of the page that never scrolls; everyone gets a toast and a line in the Chronicle.
-- The rules: floor and cap allowance, **Everyone to the cap first** (the next chapter opens only once the dungeons
+- The rules: floor and cap allowance, **Wait for the floor** (off: a chapter's dungeons open at once; only the
+  Leader changes it, with no vote), **Everyone to the cap first** (the next chapter opens only once the dungeons
   are cleared and every Adventurer has reached the cap), XP from fellowship runs past the cap, Adventurers needed for a run, how many
   must clear each dungeon, away after N days, takeover after N days, which chapters Adventurers can see, and the
   tournament.
